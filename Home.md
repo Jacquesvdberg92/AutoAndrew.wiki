@@ -9,6 +9,14 @@ By choosing to utilize the trade automation script, you acknowledge and accept t
 ## **USE AT YOUR OWN RISK**
 Remember, past performance is not indicative of future results. No trading strategy can guarantee profits, and losses can exceed deposits.
 
+# **This Bot is made for use of Crypto Andrew Premium**
+Link is here: https://web.telegram.org/a/#-1001353777414
+
+# **Support me**
+### ## BTC: bc1qk03nu6l9xnpp86v0hsczysamgvx49y80xfxw8s
+### ## ETH: 0x50dd402720AE9C643fE0464669ae607131A3a6c3
+### ## SOL: 3qnwSKc64Qy79wK6qvxQBi2KjyFEPSENhDuh5Jt64fA9
+
 # Setup for Running Script
 ## 1. **Install Python 3.11**:
    - Download and install Python 3.11 from the official Python website (https://www.python.org/downloads/).
